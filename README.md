@@ -1,7 +1,8 @@
 # G19 • İki tekerlekli robotta denge kontrolü
 
 Bursa Uludağ Üniversitesi · Robot Tasarımı ve Uygulamaları · 2026–2027 Güz  
-Ahmet Said Kayabey ve Rakhımzhan Abdrassulov
+- [Ahmet Said Kayabey · 032290148](cv/032290148_Ahmet_Said_Kayabey.pdf)
+- [Rakhımzhan Abdrassulov · 032390143](cv/032390143_Rakhimzhan_Abdrassulov.pdf)
 
 ![Robotun konumu, eğimi ve çevrim içi direnç tahmini](assets/Arayuz.png)
 
