@@ -1,0 +1,11 @@
+OK mass matrix and mechanical energy identity 81 conditions
+OK local feedback stability b=0.30: ||Acl^394||inf=0.8975
+OK local feedback stability b=1.00: ||Acl^390||inf=0.8989
+OK local feedback stability b=2.00: ||Acl^384||inf=0.8991
+OK local feedback stability b=3.00: ||Acl^377||inf=0.8987
+OK local feedback stability b=4.00: ||Acl^369||inf=0.8977
+PID: mean per-run angle error RMS: raw=0.08559, estimate=0.01007 deg
+LQR: mean per-run angle error RMS: raw=0.08559, estimate=0.01008 deg
+ADAPT: mean per-run angle error RMS: raw=0.08559, estimate=0.01008 deg
+Forecast RMSE 0.006180642999642137 0.0003667488184462976
+OK final audit
